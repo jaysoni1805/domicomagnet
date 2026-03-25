@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Domicon Clone</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo" data-bind="siteName">Domicon</div>
+      <button class="nav-btn btn-secondary open-modal-btn" data-bind="headerButtonText">Secure your slot now!</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-content fade-in-up">
+      <h1 class="hero-title" data-bind="heroTitle">Grow on socials & print money on <span class="gradient-text">autopilot.</span></h1>
+      <p class="hero-description" data-bind="heroDescription">Master the exact systems elite creators use to scale fast and monetize their brands without chasing trends.</p>
+      
+      <div class="hero-stats">
+        <div class="avatars">
+          <img src="https://i.pravatar.cc/150?img=1" alt="avatar">
+          <img src="https://i.pravatar.cc/150?img=2" alt="avatar">
+          <img src="https://i.pravatar.cc/150?img=3" alt="avatar">
+          <img src="https://i.pravatar.cc/150?img=4" alt="avatar">
+          <img src="https://i.pravatar.cc/150?img=5" alt="avatar">
+        </div>
+        <span class="stats-text" data-bind="heroStatsText">305+ DFY DOMINATORS</span>
+      </div>
+      
+      <button class="btn btn-primary open-modal-btn" data-bind="heroPrimaryButtonText">Book Your Strategy Call</button>
+    </div>
+  </header>
+
+  <!-- Mission Section -->
+  <section class="mission">
+    <div class="mission-container fade-in-up">
+      <h2 class="section-title" data-bind="missionSubtitle">Revolutionizing digital growth.</h2>
+      <p class="mission-desc" data-bind="missionText">We only take a handful of people each month to keep delivery founder-led and results sharp. If this is full, you’ll roll to next month’s intake.</p>
+      <p class="mission-highlight" data-bind="missionHighlight">Secure your slot now!</p>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services">
+    <div class="services-header fade-in-up">
+      <span class="section-subtitle" data-bind="servicesSubtitle">THE SERVICE</span>
+      <h2 class="section-title" data-bind="servicesTitle">We handle everything for you.</h2>
+    </div>
+    <div class="services-grid" id="services-container">
+      <!-- Injected by app.js -->
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="bottom-cta fade-in-up">
+    <div class="cta-card glass-panel">
+      <h2 data-bind="ctaTitle">Master the exact systems elite creators use to scale fast and monetize their brands without chasing trends.</h2>
+      <button class="btn btn-primary open-modal-btn" data-bind="ctaButtonText">Book Your Strategy Call</button>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <div class="testimonials-header fade-in-up">
+      <span class="section-subtitle" data-bind="testimonialsSubtitle">People Who Chose to Dominate.</span>
+      <h2 class="section-title" data-bind="testimonialsTitle">Built for Hustlers. Trusted by Dominators.</h2>
+    </div>
+    
+    <div class="marquee">
+      <div class="marquee-content" id="marquee-track">
+        <!-- Injected by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="logo" data-bind="siteName">Domicon</div>
+        <p class="footer-desc" data-bind="footerText">Whether you're just starting out or scaling to eight figures, we give you the tools, strategy, and edge to dominate your market.</p>
+      </div>
+      <div class="footer-guarantee">
+        <p data-bind="footerGuarantee">A 100% refund, $1K in cash and a free pizza delivered to your doorstep if we fail to deliver a month worth of content.</p>
+      </div>
+      <div class="footer-bottom">
+        <p data-bind="copyrightText">© Copyright 2026 · All rights reserved</p>
+        <div class="social-links">
+          <a href="#" data-bind-href="twitter" class="social-link">𝕏</a>
+          <a href="#" data-bind-href="instagram" class="social-link">Ig</a>
+          <a href="#" data-bind-href="linkedin" class="social-link">In</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div class="modal-overlay" id="booking-modal">
+    <div class="modal-content glass-panel">
+      <button class="close-modal">&times;</button>
+      <h2>Book Your Strategy Call</h2>
+      <p>Enter your details to find a time.</p>
+      <form id="booking-form" onsubmit="event.preventDefault(); alert('Booking Submitted!'); document.getElementById('booking-modal').classList.remove('show'); setTimeout(()=>{document.getElementById('booking-modal').style.display = 'none';},300);">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <select required>
+          <option value="">Monthly Revenue</option>
+          <option value="<10k">Under $10k</option>
+          <option value="10k-50k">$10k - $50k</option>
+          <option value="50k+">$50k+</option>
+        </select>
+        <button type="submit" class="btn btn-primary w-100">Confirm Booking</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
